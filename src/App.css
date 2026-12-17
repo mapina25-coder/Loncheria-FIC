@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+:root { --naranja: #c2410c; --texto: #1f1f1d; --linea: #d9d9d3; --fondo: #f3f3f0; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Inter, system-ui, sans-serif; background: var(--fondo); color: var(--texto); }
+h1, h2 { font-weight: 400; letter-spacing: -.02em; }
+h2 { font-size: 2rem; margin: 4px 0 20px; }
+h3 { font-weight: 600; margin: 4px 0; }
+header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 24px; background: #fff; border-bottom: 1px solid var(--linea); }
+main { max-width: 1160px; margin: auto; padding: 32px 20px; }
+button { font: inherit; font-size: .9rem; cursor: pointer; padding: 10px 16px; border: 1px solid #bbb; border-radius: 6px; background: #fff; color: var(--texto); }
+button:disabled { opacity: .5; cursor: default; }
+.primario { background: var(--naranja); border-color: var(--naranja); color: #fff; font-weight: 600; }
+.nav, .link { border: 0; background: none; }
+.nav.activo { color: var(--naranja); }
+.link { text-decoration: underline; }
+.marca { font-weight: 700; }
+.marca span { background: var(--texto); color: #fff; border-radius: 6px; padding: 10px 8px; }
+.acciones { display: flex; gap: 8px; }
+.acciones > button { flex: 1; white-space: nowrap; }
+.ceja { color: var(--naranja); font-size: .72rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; }
+.portada { text-align: center; padding-top: 30px; }
+.portada h1 { font-size: clamp(2rem, 5vw, 3rem); max-width: 620px; margin: 12px auto; }
+.tarjetas, .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+.tarjetas { margin-top: 48px; text-align: left; }
+.tarjetas .panel { align-items: flex-start; }
+.tarjetas p { flex: 1; }
+.tarjetas h3 { display: flex; justify-content: space-between; align-self: stretch; }
+em { color: var(--linea); font-style: normal; font-size: 1.5rem; }
+.panel, article { display: flex; flex-direction: column; gap: 8px; background: #fff; border: 1px solid var(--linea); border-radius: 10px; padding: 24px; margin-bottom: 12px; }
+.rejilla article { padding: 0; overflow: hidden; }
+.foto { width: 100%; height: 130px; object-fit: cover; display: grid; place-items: center; background: #deded9; color: #777; font-size: .8rem; }
+.info { display: flex; flex-direction: column; gap: 8px; padding: 14px; }
+.barra { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.barra input { max-width: 280px; }
+.chip { border-radius: 99px; margin: 0 4px 4px 0; }
+.chip.activo { background: var(--texto); color: #fff; }
+input, textarea { font: inherit; width: 100%; padding: 10px; border: 1px solid var(--linea); border-radius: 6px; }
+.form, .modal { max-width: 440px; width: 100%; margin: auto; }
+.fondo { position: fixed; inset: 0; background: #0008; display: flex; padding: 16px; overflow: auto; }
+.par, dl div { display: flex; justify-content: space-between; gap: 12px; }
+dd { margin: 0; text-align: right; }
+.total { font-size: 1.4rem; border-top: 1px solid var(--linea); padding-top: 12px; }
+.columnas { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 20px; }
+.columnas > div { flex: 2 1 460px; }
+aside { flex: 1 1 260px; }
+.fila { flex-direction: row; flex-wrap: wrap; }
+.fila .foto { width: 130px; }
+.crece { flex: 1; min-width: 180px; }
+.lado { display: flex; flex-direction: column; align-items: flex-end; gap: 16px; }
+.insignia { background: #ffedd5; color: var(--naranja); border-radius: 99px; padding: 4px 12px; font-size: .8rem; font-weight: 600; height: fit-content; }
+.listo .insignia { background: #dcfce7; color: #166534; }
+.pasos { display: flex; padding: 0; list-style: none; text-align: center; font-size: .8rem; }
+.pasos li { flex: 1; border-top: 4px solid var(--linea); padding-top: 8px; color: #888; }
+.pasos .hecho { border-color: var(--naranja); color: var(--texto); }
+.listo .pasos .hecho { border-color: #237a45; }
+.si { color: #237a45; }
+.no { color: var(--naranja); }

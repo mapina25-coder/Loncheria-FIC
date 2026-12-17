@@ -1,0 +1,342 @@
+[
+ {
+  "id": 1,
+  "nombre": "Torta de jamón",
+  "categoria": "Tortas",
+  "precio": 45,
+  "stock": 7,
+  "detalles": {
+   "Categoría": "Tortas",
+   "Ingredientes": "Jamón, queso, jitomate",
+   "Porción": "1 pieza",
+   "Preparación": "8 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 7,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 2,
+  "nombre": "Torta de pierna",
+  "categoria": "Tortas",
+  "precio": 55,
+  "stock": 8,
+  "detalles": {
+   "Categoría": "Tortas",
+   "Ingredientes": "Pierna, aguacate, cebolla",
+   "Porción": "1 pieza",
+   "Preparación": "8 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 8,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 3,
+  "nombre": "Torta de milanesa",
+  "categoria": "Tortas",
+  "precio": 60,
+  "stock": 9,
+  "detalles": {
+   "Categoría": "Tortas",
+   "Ingredientes": "Milanesa, lechuga, jitomate",
+   "Porción": "1 pieza",
+   "Preparación": "8 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 9,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 4,
+  "nombre": "Torta de huevo con chorizo",
+  "categoria": "Tortas",
+  "precio": 45,
+  "stock": 10,
+  "detalles": {
+   "Categoría": "Tortas",
+   "Ingredientes": "Huevo, chorizo, frijoles",
+   "Porción": "1 pieza",
+   "Preparación": "8 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 10,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 5,
+  "nombre": "Torta cubana",
+  "categoria": "Tortas",
+  "precio": 70,
+  "stock": 11,
+  "detalles": {
+   "Categoría": "Tortas",
+   "Ingredientes": "Milanesa, pierna, jamón, queso",
+   "Porción": "1 pieza",
+   "Preparación": "8 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 11,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 6,
+  "nombre": "Agua de horchata",
+  "categoria": "Bebidas",
+  "precio": 20,
+  "stock": 12,
+  "detalles": {
+   "Categoría": "Bebidas",
+   "Ingredientes": "Arroz, canela, azúcar",
+   "Porción": "1 vaso o botella",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 12,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 7,
+  "nombre": "Agua de jamaica",
+  "categoria": "Bebidas",
+  "precio": 20,
+  "stock": 13,
+  "detalles": {
+   "Categoría": "Bebidas",
+   "Ingredientes": "Flor de jamaica, azúcar",
+   "Porción": "1 vaso o botella",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 13,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 8,
+  "nombre": "Refresco 600 ml",
+  "categoria": "Bebidas",
+  "precio": 22,
+  "stock": 14,
+  "detalles": {
+   "Categoría": "Bebidas",
+   "Ingredientes": "Refresco embotellado",
+   "Porción": "1 vaso o botella",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 14,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 9,
+  "nombre": "Café americano",
+  "categoria": "Bebidas",
+  "precio": 18,
+  "stock": 6,
+  "detalles": {
+   "Categoría": "Bebidas",
+   "Ingredientes": "Café de grano, agua",
+   "Porción": "1 vaso o botella",
+   "Preparación": "2 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 6,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 10,
+  "nombre": "Jugo de naranja",
+  "categoria": "Bebidas",
+  "precio": 25,
+  "stock": 7,
+  "detalles": {
+   "Categoría": "Bebidas",
+   "Ingredientes": "Naranja natural",
+   "Porción": "1 vaso o botella",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 7,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 11,
+  "nombre": "Hamburguesa sencilla",
+  "categoria": "Snacks",
+  "precio": 50,
+  "stock": 8,
+  "detalles": {
+   "Categoría": "Snacks",
+   "Ingredientes": "Carne de res, queso, verdura",
+   "Porción": "1 orden",
+   "Preparación": "10 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 8,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 12,
+  "nombre": "Papas a la francesa",
+  "categoria": "Snacks",
+  "precio": 30,
+  "stock": 9,
+  "detalles": {
+   "Categoría": "Snacks",
+   "Ingredientes": "Papa, sal",
+   "Porción": "1 orden",
+   "Preparación": "10 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 9,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 13,
+  "nombre": "Nachos con queso",
+  "categoria": "Snacks",
+  "precio": 35,
+  "stock": 10,
+  "detalles": {
+   "Categoría": "Snacks",
+   "Ingredientes": "Totopos, queso, jalapeño",
+   "Porción": "1 orden",
+   "Preparación": "10 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 10,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 14,
+  "nombre": "Sincronizada",
+  "categoria": "Snacks",
+  "precio": 40,
+  "stock": 11,
+  "detalles": {
+   "Categoría": "Snacks",
+   "Ingredientes": "Tortilla de harina, jamón, queso",
+   "Porción": "1 orden",
+   "Preparación": "10 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 11,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 15,
+  "nombre": "Burrito de asada",
+  "categoria": "Snacks",
+  "precio": 55,
+  "stock": 12,
+  "detalles": {
+   "Categoría": "Snacks",
+   "Ingredientes": "Carne asada, frijoles, tortilla",
+   "Porción": "1 orden",
+   "Preparación": "10 min",
+   "Temperatura": "Caliente",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 12,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 16,
+  "nombre": "Pastel de chocolate",
+  "categoria": "Postres",
+  "precio": 30,
+  "stock": 13,
+  "detalles": {
+   "Categoría": "Postres",
+   "Ingredientes": "Harina, cacao, huevo, leche",
+   "Porción": "1 porción",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 13,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 17,
+  "nombre": "Gelatina",
+  "categoria": "Postres",
+  "precio": 15,
+  "stock": 14,
+  "detalles": {
+   "Categoría": "Postres",
+   "Ingredientes": "Grenetina, azúcar, fruta",
+   "Porción": "1 porción",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 14,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 18,
+  "nombre": "Galletas de avena",
+  "categoria": "Postres",
+  "precio": 12,
+  "stock": 6,
+  "detalles": {
+   "Categoría": "Postres",
+   "Ingredientes": "Avena, harina, azúcar",
+   "Porción": "1 porción",
+   "Preparación": "2 min",
+   "Temperatura": "Al tiempo",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 6,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 19,
+  "nombre": "Fruta con chile",
+  "categoria": "Postres",
+  "precio": 25,
+  "stock": 7,
+  "detalles": {
+   "Categoría": "Postres",
+   "Ingredientes": "Fruta de temporada, chile, limón",
+   "Porción": "1 porción",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 7,
+   "Pago": "Al recoger"
+  }
+ },
+ {
+  "id": 20,
+  "nombre": "Flan",
+  "categoria": "Postres",
+  "precio": 22,
+  "stock": 0,
+  "detalles": {
+   "Categoría": "Postres",
+   "Ingredientes": "Leche, huevo, caramelo",
+   "Porción": "1 porción",
+   "Preparación": "2 min",
+   "Temperatura": "Fría",
+   "Horario": "7:00 a. m. a 7:00 p. m.",
+   "Disponibles": 0,
+   "Pago": "Al recoger"
+  }
+ }
+]
